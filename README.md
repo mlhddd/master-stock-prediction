@@ -2,6 +2,8 @@
 
 How does the training objective affect the ranking of stocks? This PyTorch experiment compares standardized mean squared error with direct optimization of the daily information coefficient (IC). A second comparison changes the temperature of the market gate while keeping the loss fixed.
 
+[中文](README.zh-CN.md)
+
 **Scope.** This is a public, CPU-sized adaptation of an S&P 500 research workflow. The example generates a synthetic panel with changing index membership and a known conditional signal. All numbers below describe that simulation. No WRDS data, trained weights or historical performance claims are included.
 
 ## Run locally
